@@ -1,0 +1,10 @@
+{
+  "rawPath": "/users/REPLACE_ID",
+  "requestContext": {
+    "http": {
+      "method": "PUT"
+    }
+  },
+  "queryStringParameters": {},
+  "body": "{\"email\": \"bad\"}"
+}

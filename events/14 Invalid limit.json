@@ -1,0 +1,11 @@
+{
+  "rawPath": "/users",
+  "requestContext": {
+    "http": {
+      "method": "GET"
+    }
+  },
+  "queryStringParameters": {
+    "limit": "0"
+  }
+}

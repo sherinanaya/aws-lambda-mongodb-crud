@@ -1,0 +1,9 @@
+{
+  "rawPath": "/users/REPLACE_ID",
+  "requestContext": {
+    "http": {
+      "method": "GET"
+    }
+  },
+  "queryStringParameters": {}
+}

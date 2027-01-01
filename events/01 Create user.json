@@ -1,0 +1,10 @@
+{
+  "rawPath": "/users",
+  "requestContext": {
+    "http": {
+      "method": "POST"
+    }
+  },
+  "queryStringParameters": {},
+  "body": "{\"name\": \"Asha\", \"email\": \"asha@example.com\"}"
+}

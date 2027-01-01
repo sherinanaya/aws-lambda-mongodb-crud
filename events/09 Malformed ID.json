@@ -1,0 +1,9 @@
+{
+  "rawPath": "/users/abc",
+  "requestContext": {
+    "http": {
+      "method": "GET"
+    }
+  },
+  "queryStringParameters": {}
+}
